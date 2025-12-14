@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pakkero — Strategic Packaging Design</title>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Helvetica+Neue:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  <style>
+    :root {
+      --primary: #bc00bf;
+      --secondary: #6eba42;
+      --white: #ffffff;
+      --black: #000000;
+      --grey: #bfbfbf;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Helvetica Neue", Arial, sans-serif;
+    }
+
+    body {
+      background: var(--black);
+      color: var(--white);
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      padding: 20px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(0,0,0,0.6);
+      z-index: 100;
+    }
+
+    header .logo {
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--white);
+      font-size: 15px;
+    }
+
+    nav .contact-btn {
+      padding: 10px 22px;
+      background: var(--primary);
+      border-radius: 30px;
+      font-weight: 600;
+    }
+
+    .hero {
+      min-height: 100vh;
+      background:
+        linear-gradient(to right, rgba(0,0,0,0.85) 45%, rgba(0,0,0,0.2)),
+        url("Banner.png") center / cover no-repeat;
+      display: flex;
+      align-items: center;
+      padding: 120px 60px 60px;
+    }
+
+    .hero-content {
+      max-width: 600px;
+      text-align: left;
+    }
+
+    .hero h1 {
+      font-size: 56px;
+      line-height: 1.1;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 16px;
+      color: var(--grey);
+      max-width: 480px;
+      margin-bottom: 35px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 26px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: var(--white);
+    }
+
+    .btn-whatsapp {
+      background: var(--secondary);
+      color: #000;
+    }
+
+    section {
+      padding: 100px 60px;
+    }
+
+    .section-title {
+      font-size: 36px;
+      margin-bottom: 50px;
+      text-align: center;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+    }
+
+    .service-card {
+      background: #111;
+      padding: 30px;
+      border-radius: 14px;
+    }
+
+    .service-card h3 {
+      margin-bottom: 12px;
+      color: var(--white);
+    }
+
+    .service-card p {
+      color: var(--grey);
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .disclaimer {
+      margin-top: 40px;
+      padding: 20px;
+      background: #111;
+      border-left: 4px solid var(--primary);
+      font-size: 14px;
+      color: var(--grey);
+    }
+
+    .portfolio {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+    }
+
+    .portfolio-item {
+      height: 180px;
+      background: #111;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 600;
+      border-radius: 14px;
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    .contact h2 {
+      font-size: 40px;
+      margin-bottom: 20px;
+    }
+
+    .contact p {
+      font-size: 18px;
+      color: var(--primary);
+    }
+
+    footer {
+      padding: 30px;
+      background: #000;
+      text-align: center;
+      font-size: 14px;
+      color: var(--grey);
+    }
+
+    footer a {
+      color: var(--secondary);
+      text-decoration: none;
+      margin-bottom: 10px;
+      display: inline-block;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        padding: 20px;
+      }
+
+      .hero {
+        padding: 120px 20px 60px;
+      }
+
+      .hero h1 {
+        font-size: 42px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Pakkero</div>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#work">Work</a>
+    <a href="#process">Process</a>
+    <a href="#contact" class="contact-btn">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>We create design files<br>that build brands.</h1>
+    <p>Strategic packaging design focused on clarity, shelf impact, and long-term brand value.</p>
+    <div class="hero-buttons">
+      <a href="mailto:hello@pakkero.in" class="btn btn-primary">
+        <i class="fa-solid fa-envelope"></i> Start a Project
+      </a>
+      <a href="https://wa.me/919310903953" class="btn btn-whatsapp">
+        <i class="fa-brands fa-whatsapp"></i> WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <h2 class="section-title">Strategic Packaging Design</h2>
+  <div class="services">
+    <div class="service-card">
+      <h3>Label Design</h3>
+      <p>Labels designed for instant clarity, compliance, and shelf impact. Information is structured so customers understand the product in seconds.</p>
+    </div>
+    <div class="service-card">
+      <h3>Box Packaging</h3>
+      <p>Packaging layouts built around hierarchy, whitespace, and unboxing flow to create a premium first impression.</p>
+    </div>
+    <div class="service-card">
+      <h3>Brand Identity</h3>
+      <p>Visual systems designed to scale across packaging formats, ensuring consistency across labels, boxes, and digital assets.</p>
+    </div>
+  </div>
+
+  <div class="disclaimer">
+    Design services only. We provide professional design files. Printing and manufacturing are not included.
+  </div>
+</section>
+
+<section id="work">
+  <h2 class="section-title">Work</h2>
+  <div class="portfolio">
+    <div class="portfolio-item">Organic Tea</div>
+    <div class="portfolio-item">Skincare</div>
+    <div class="portfolio-item">Coffee</div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Let's work together</h2>
+  <p>hello@pakkero.in</p>
+</section>
+
+<footer>
+  <a href="https://wa.me/919310903953">WhatsApp Us</a>
+  <div>© 2024 Pakkero Design Studio</div>
+</footer>
+
+</body>
+</html>
